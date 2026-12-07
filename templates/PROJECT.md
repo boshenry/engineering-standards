@@ -1,0 +1,11 @@
+# Project
+- Objective:
+- Owner:
+- Risk tier and rationale:
+- Architecture and stack:
+- Data classification:
+- Acceptance criteria:
+- Local commands (lint, type, test, build, security):
+- Deployment target:
+- Required approvals:
+- Engineering standard version and source commit:
